@@ -20,6 +20,8 @@ Vous trouverez aussi un dépot sur les [Itinérances](https://github.com/nomades
 
 Ce github wiki est ouvert pour vous proposer un fil d'Arianne vous permettant de vous acculturer à la plateforme d'édition collaborative qu'est github tout en vous offrant les possibilités d'y créer vos propres projets documentés en open source, d'améliorer le travail d'autres personnes, de suggérer des idées, de déposer vos écrits propres ouverts à contribution. Puis, in fine, partager ce que vous avez acquis comme nouvelles compétences et nuoveaux savoirs à d'autres.
 
+Les page suivantes de ce wiki sont un pas à pas pour faciliter la contribution. 
+
 Si vous avez des questions sur ce wiki ou sur ce projet, pourquoi pas ouvrir une [ISSUE](https://github.com/nomades/camps/issues) pour décrire votre question et ouvrir un fil de dialogue ?
 
 ## Rencontres 
